@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Luciana Anchoverri, software developer focused on applied AI: projects, experience, teaching and education.">
+<meta property="og:title" content="Luciana Anchoverri">
+<meta property="og:description" content="Portfolio of Luciana Anchoverri, software developer focused on applied AI: projects, experience, teaching and education.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://luanchoverri.github.io/">
+<meta property="og:image" content="https://luanchoverri.github.io/img/foto.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f4e9e'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='white' text-anchor='middle'%3ELA%3C/text%3E%3C/svg%3E">
+<title>Luciana Anchoverri</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171a);--ink:light-dark(#1c1f23,#eceef0);--soft:light-dark(#5d646c,#a3abb4);--line:light-dark(#e2e5e9,#30353b);--blue:light-dark(#1f4e9e,#8db4f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,p,ul{margin:0}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.i{width:17px;height:17px;flex:none}
+.page{max-width:1120px;margin:0 auto;padding:48px max(5vw,16px,env(safe-area-inset-right,0px)) 72px max(5vw,16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:240px minmax(0,1fr);gap:64px;align-items:start}
+.me{position:sticky;top:48px;display:grid;gap:18px;font-size:15px}
+h1{font-size:23px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.me img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.me ul{list-style:none;padding:0}
+.me li,.me li a{display:flex;align-items:center;gap:10px;min-height:36px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;margin-bottom:40px}
+.set{display:flex;flex-wrap:wrap;gap:6px}
+.set button{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:8px;background:none;font-weight:500;font-size:14px}
+.set button:hover{border-color:var(--soft)}
+.set button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+#theme{width:40px;padding:0;justify-content:center}
+.line{border-left:1px solid var(--line);padding-left:32px;margin-left:5px}
+.year{position:relative;font-size:15px;font-weight:600;color:var(--soft);padding-bottom:22px}
+.year::before{content:"";position:absolute;left:-38px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--blue)}
+article{display:grid;gap:10px;padding-bottom:52px}
+.kind,.tags{font-size:14px;color:var(--soft)}
+h2{font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.01em}
+.links{display:flex;flex-wrap:wrap;gap:0 22px}
+.links a{display:inline-flex;align-items:center;min-height:40px;font-weight:500}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:none;scroll-snap-align:start;display:block;height:340px;width:auto;max-width:100%;object-fit:contain;border-radius:8px;border:1px solid var(--line)}
+.strip img.wide{height:auto;max-height:340px;align-self:center}
+.nav{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:14px;color:var(--soft)}
+.nav button{width:40px;height:40px;flex:none;border-radius:8px;border:1px solid var(--line);background:none}
+.nav button:disabled{opacity:.35;cursor:default}
+@media(max-width:820px){
+ .page{grid-template-columns:minmax(0,1fr);gap:32px;padding-top:28px}
+ .me{position:static;border-bottom:1px solid var(--line);padding-bottom:24px}
+ .me img{width:150px}
+ .me ul{display:flex;flex-wrap:wrap;gap:0 22px}
+ .line{padding-left:22px}.year::before{left:-28px}
+}
+</style>
+
+<style>img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<div class="page">
+<aside class="me">
+ <h1>Luciana Anchoverri</h1>
+ <img src="img/foto.jpg" alt="Portrait of Luciana Anchoverri">
+ <p id="bio"></p>
+ <ul id="contact"></ul>
+</aside>
+<main>
+ <div class="bar">
+  <div class="set" id="filters" role="group"></div>
+  <div class="set">
+   <button id="en" lang="en">English</button><button id="es" lang="es">Español</button>
+   <button id="theme"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+ </div>
+ <div class="line" id="line"></div>
+</main>
+</div>
+
+<script>
+{
+/* ============ TU CONTENIDO: se edita acá. Cada texto va como [español, inglés] ============ */
+const BIO = ['Desarrolladora de software enfocada en IA aplicada: construyo sistemas con LLMs, OCR y RAG que convierten documentos en datos útiles. Estoy en la recta final de Ingeniería de Sistemas en UNICEN.',
+ 'Software developer focused on applied AI: I build systems with LLMs, OCR and RAG that turn documents into useful data. I am finishing my Systems Engineering degree at UNICEN.'];
+const CONTACT = [
+ ['GitHub', 'https://github.com/luanchoverri'],
+ // ['LinkedIn', 'https://linkedin.com/in/TU-USUARIO'],
+ // ['tu@email.com', 'mailto:tu@email.com'],
+];
+const KINDS = { all:['Todo','All'], project:['Proyectos','Projects'], work:['Experiencia','Experience'], teach:['Docencia','Teaching'], study:['Formación','Education'] };
+const ONE = { project:['Proyecto','Project'], work:['Experiencia','Experience'], teach:['Docencia','Teaching'], study:['Formación','Education'] };
+const ITEMS = [
+{ year:['Actualidad','Present'], kind:'work', title:['Desarrolladora de software, IA y automatización','Software developer, AI and automation'],
+  text:[['Desarrollo un sistema que lee comprobantes con OCR y modelos de lenguaje, y los carga en SAP Business One.','I develop a system that reads receipts with OCR and language models, and loads them into SAP Business One.'],
+   ['Trabajo en un analizador de facturas que toma los mails entrantes, extrae los datos con Gemini, usa Claude como respaldo y los pasa a Odoo.','I work on an invoice analyzer that picks up incoming emails, extracts the data with Gemini, uses Claude as a fallback and passes it on to Odoo.'],
+   ['Participé en un sistema RAG para hacerles preguntas a documentos en lenguaje natural.','I took part in a RAG system for asking documents questions in natural language.']],
+  tags:'Python, AWS Textract, AWS Bedrock, RAG, Docker' },
+{ year:['Actualidad','Present'], kind:'teach', title:['Docente de diseño orientado a objetos en Java','Object-oriented design instructor, Java'],
+  text:[['Doy clases en la universidad y preparo material que resuelve problemas de examen con patrones como Composite, Strategy y Template Method.','I teach at university and prepare material that solves exam problems with patterns such as Composite, Strategy and Template Method.'],
+  ] },
+{ year:['Actualidad','Present'], kind:'study', title:['Ingeniería de Sistemas, UNICEN','Systems Engineering, UNICEN'],
+  text:[['En la recta final de la carrera, con mi proyecto final sobre imágenes médicas en el Instituto PLADEMA.','In the final stretch of the degree, with my final project on medical imaging at Instituto PLADEMA.']] },
+{ year:['2026','2026'], kind:'project', title:['Pilo','Pilo'],
+  text:[['Diseñé y desarrollé, durante el curso Turno Noche, una aplicación para pileteros independientes: el profesional dicta el trabajo realizado y Pilo arma el reporte para enviarle al cliente por WhatsApp.','During the Turno Noche course I designed and developed an application for independent pool cleaners: they dictate the work done and Pilo writes the report to send the client on WhatsApp.'],
+   ['Consulté a potenciales usuarios y ajusté el producto a partir de sus respuestas: cada piletero elige los servicios que ofrece y el reporte muestra solo esos.','I consulted potential users and adjusted the product based on their answers: each pool cleaner chooses the services they offer and the report shows only those.'],
+   ['Incluye la agenda del día, el historial de cada pileta y una página web propia para cada piletero.','It includes the day\'s schedule, the history of each pool and a website for each pool cleaner.']],
+  tags:'React, Supabase, Amazon Bedrock, Vercel',
+  links:[[['Ver sitio','Visit site'],'https://pilo-landing-two.vercel.app/'],[['Instagram','Instagram'],'https://www.instagram.com/pilo.piletas/']],
+  imgs:[['pilo-2-recorrido',316,620,['El recorrido del día, con las visitas en orden','The day\'s route, with visits in order']],['pilo-3-audio',316,372,['Grabación de audio con fotos del antes y el después','Audio recording with before and after photos']],['pilo-4-reporte',316,386,['El reporte listo para enviar por WhatsApp','The report, ready to send on WhatsApp']],['pilo-5-mi-pileta',316,648,['Lo que ve el cliente en Mi Pileta','What the client sees in Mi Pileta']],['pilo-1-inicio',1280,800,['Página de inicio de Pilo','Pilo home page']]] },
+{ year:['2026','2026'], kind:'project', title:['Cuadra','Cuadra'],
+  text:[['Desarrollo un producto propio para estudios contables que lee facturas con IA y las cruza con Mis Comprobantes de ARCA para encontrar lo que no coincide.','I am developing my own product for accounting firms, which reads invoices with AI and checks them against ARCA\'s Mis Comprobantes to find what does not match.'],
+   ['Tengo a cargo la definición del producto, el diseño y el desarrollo.','I am responsible for product definition, design and development.']] },
+{ year:['2026','2026'], kind:'project', title:['Segmentación de arterias coronarias','Coronary artery segmentation'],
+  text:[['Diseñé e implementé, como proyecto final en el Instituto PLADEMA, una aplicación en Python que segmenta arterias coronarias en imágenes médicas DICOM.','As my final project at Instituto PLADEMA, I designed and implemented a Python application that segments coronary arteries in DICOM medical images.'],
+   ['El objetivo es ayudar a los médicos a alinear los cuadros donde las arterias no se ven con aquellos donde sí, como una realidad aumentada.','The goal is to help doctors align the frames where the arteries cannot be seen with those where they can, like augmented reality.']],
+  tags:'Python, OpenCV, scikit-image, DICOM, Docker' },
+{ year:['2026','2026'], kind:'study', title:['AWS Certified AI Practitioner','AWS Certified AI Practitioner'],
+  text:[['Certificación de Amazon Web Services en fundamentos de inteligencia artificial y sus servicios en la nube.','Amazon Web Services certification in the fundamentals of artificial intelligence and its cloud services.']] },
+{ year:['2025','2025'], kind:'project', title:['Bot de trading algorítmico','Algorithmic trading bot'],
+  text:[['Programé un bot que prueba tres estrategias sobre datos históricos, para una materia optativa.','I wrote a bot that tests three strategies on historical data, for an elective course.'],
+   ['La combinación de bandas de Bollinger y RSI fue la que mejor rindió a largo plazo. La media móvil simple de 250 días dio un rendimiento bajo en 19 años.','The combination of Bollinger bands and RSI performed best over the long term. The 250-day simple moving average gave a low return over 19 years.']],
+  tags:'Python', links:[[['Código','Code'],'https://github.com/luanchoverri/bot_trading_algoritmico']] },
+{ year:['2025','2025'], kind:'project', title:['Carrito de compras en React','React shopping cart'],
+  text:[['Hice una aplicación web para explorar productos, agregarlos al carrito y gestionar la compra.','I made a web application for browsing products, adding them to a cart and managing the purchase.']],
+  tags:'React, TypeScript, Vite', links:[[['Código','Code'],'https://github.com/luanchoverri/shopping-cart']] },
+{ year:['2023','2023'], kind:'project', title:['Predicción de Bitcoin con CNN y GRU','Bitcoin prediction with CNN and GRU'],
+  text:[['Entrené una red neuronal híbrida para la optativa Neurociencia del Machine Learning: mira 14 días de precios y pronostica los 6 siguientes.','I trained a hybrid neural network for the Neuroscience of Machine Learning elective: it looks at 14 days of prices and forecasts the next 6.'],
+   ['Usé 904 registros diarios desde 2021 y dejé afuera los años anteriores para evitar el ruido de un mercado menos maduro.','I used 904 daily records from 2021 onward and left out earlier years to avoid the noise of a less mature market.']],
+  tags:'Python, TensorFlow, scikit-learn', links:[[['Código','Code'],'https://github.com/luanchoverri/neural_network_course_UNICEN']] },
+{ year:['2023','2023'], kind:'work', title:['Bootcamp de frontend en Lamansys','Frontend bootcamp at Lamansys'],
+  text:[['Construí en equipo una aplicación al estilo Jira para organizar proyectos en épicas, historias de usuario y tareas, trabajando con Scrum.','As part of a team I built a Jira-style application to organize projects into epics, user stories and tasks, working with Scrum.']],
+  tags:'Angular, TypeScript, Docker', links:[[['Código','Code'],'https://github.com/luanchoverri/ProjectManagement']],
+  imgs:[['gestion-1-inicio',1362,756,['Panel de inicio con tareas e historias de usuario','Home dashboard with tasks and user stories']],['gestion-2-proyecto',1326,744,['Formulario para crear un proyecto','Form to create a project']]] },
+{ year:['2022','2022'], kind:'project', title:['Compilador en Java','Compiler in Java'],
+  text:[['Construí un compilador para la universidad: reconoce los tokens, informa los errores léxicos, arma la tabla de símbolos y genera código assembler.','I built a compiler for university: it recognizes tokens, reports lexical errors, builds the symbol table and generates assembly code.']],
+  tags:'Java, Assembler', links:[[['Código','Code'],'https://github.com/luanchoverri/TPECompiladores']] },
+];
+/* ============ FIN DEL CONTENIDO ============ */
+
+const $ = id => document.getElementById(id);
+const get = k => { try { return localStorage.getItem(k) } catch { return null } };
+const put = (k, v) => { try { localStorage.setItem(k, v) } catch {} };
+let L = get('idioma') === 'es' ? 0 : 1, F = 'all';
+const t = p => p[L];
+
+const ico = d => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const I = { all:'<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>', project:'<path d="M3 6h6l2 2h10v11H3z"/>', work:'<path d="M3 8h18v12H3zM9 8V4h6v4M3 13h18"/>', teach:'<path d="m2 9 10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5"/>', study:'<path d="M4 4h12l4 4v12H4zM8 12h8M8 16h8"/>', pin:'<path d="M12 22s7-7 7-12a7 7 0 1 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/>', link:'<path d="M10 14a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l1-1"/>' };
+const ext = 'target="_blank" rel="noopener"';
+const card = it => `<article><p class="kind">${t(ONE[it.kind])}</p><h2>${t(it.title)}</h2>${it.text.map(p => `<p>${t(p)}</p>`).join('')}${it.tags ? `<p class="tags">${it.tags}</p>` : ''}${it.links ? `<div class="links">${it.links.map(([n, u]) => `<a href="${u}" ${ext}>${t(n)}&nbsp;↗</a>`).join('')}</div>` : ''}${it.imgs ? `<div class="reel"><div class="strip" tabindex="0" role="region" aria-label="${t(['Capturas de','Screenshots of'])} ${t(it.title)}">${it.imgs.map(([s, w, h, a]) => `<img ${w > h ? 'class="wide" ' : ''}src="img/${s}.jpg" width="${w}" height="${h}" alt="${t(a)}">`).join('')}</div><div class="nav"><button data-go="-1" aria-label="${t(['Anterior','Previous'])}">←</button><button data-go="1" aria-label="${t(['Siguiente','Next'])}">→</button><span aria-live="polite"></span></div></div>` : ''}</article>`;
+
+function reel(el) {
+ const s = el.querySelector('.strip'), [a, b] = el.querySelectorAll('button'), lab = el.querySelector('span'), k = [...s.children];
+ const at = () => { if (s.scrollLeft + s.clientWidth >= s.scrollWidth - 4) return k.length - 1; let m = 0; k.forEach((c, i) => { if (c.offsetLeft - k[0].offsetLeft <= s.scrollLeft + 8) m = i }); return m };
+ const upd = () => { a.disabled = s.scrollLeft < 4; b.disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; lab.textContent = k[at()].alt };
+ const go = d => { const i = Math.max(0, Math.min(k.length - 1, at() + d)); s.scrollTo({ left: k[i].offsetLeft - k[0].offsetLeft, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }) };
+ a.onclick = () => go(-1); b.onclick = () => go(1);
+ s.onkeydown = e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); go(e.key === 'ArrowRight' ? 1 : -1) } };
+ s.onscroll = upd; upd(); k.forEach(i => i.onload = upd);
+}
+
+function draw() {
+ document.documentElement.lang = L ? 'en' : 'es';
+ $('bio').textContent = t(BIO);
+ $('contact').innerHTML = `<li>${ico(I.pin)}Buenos Aires, Argentina</li>` + CONTACT.map(([n, u]) => `<li><a href="${u}" ${u[0] === 'h' ? ext : ''}>${ico(I.link)}${n}</a></li>`).join('');
+ $('filters').setAttribute('aria-label', t(['Filtrar por tipo','Filter by type']));
+ $('filters').innerHTML = Object.entries(KINDS).map(([k, p]) => `<button id="f-${k}" data-k="${k}" aria-pressed="${k === F}">${ico(I[k])}${t(p)}</button>`).join('');
+ $('es').setAttribute('aria-pressed', !L); $('en').setAttribute('aria-pressed', !!L);
+ $('theme').setAttribute('aria-label', t(['Cambiar tema','Switch theme']));
+ let y = ''; $('line').innerHTML = ITEMS.filter(i => F === 'all' || i.kind === F).map(i => { const h = i.year[0] !== y ? `<p class="year">${t(i.year)}</p>` : ''; y = i.year[0]; return h + card(i) }).join('');
+ document.querySelectorAll('.reel').forEach(reel);
+}
+$('filters').onclick = e => { const b = e.target.closest('button'); if (b) { F = b.dataset.k; draw(); $('f-' + F).focus() } };
+$('es').onclick = () => { L = 0; put('idioma', 'es'); draw() };
+$('en').onclick = () => { L = 1; put('idioma', 'en'); draw() };
+$('theme').onclick = () => { const r = document.documentElement, dark = r.dataset.theme ? r.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches; r.dataset.theme = dark ? 'light' : 'dark' };
+draw();
+}
+</script>
+
+</body>
+</html>
